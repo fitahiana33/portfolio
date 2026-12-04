@@ -1,0 +1,300 @@
+{
+  "navigation": {
+    "home": "Accueil",
+    "about": "À propos",
+    "skills": "Compétences",
+    "projects": "Projets",
+    "experience": "Expériences",
+    "contact": "Contact",
+    "main": "Navigation principale",
+    "mobile": "Navigation mobile",
+    "comingSoon": "Cette section sera bientôt disponible",
+    "openMenu": "Ouvrir le menu de navigation",
+    "closeMenu": "Fermer le menu de navigation",
+    "language": "Langue",
+    "french": "Français",
+    "english": "Anglais"
+  },
+  "theme": {
+    "choose": "Choisir le thème",
+    "light": "Thème clair",
+    "dark": "Thème sombre",
+    "system": "Thème système"
+  },
+  "hero": {
+    "availability": "Disponible pour de nouvelles opportunités",
+    "greeting": "Bonjour, je suis",
+    "role": "Développeur Full Stack",
+    "description": "Je conçois et développe des applications web et mobiles modernes, performantes et maintenables, de l’interface utilisateur jusqu’au backend.",
+    "projects": "Voir mes projets",
+    "cv": "Télécharger mon CV",
+    "cvUnavailable": "Le CV sera bientôt disponible",
+    "locationPrefix": "Basé à",
+    "portraitAlt": "Illustration de remplacement neutre pour la photo de Fitahiana",
+    "technologyStack": "Technologies utilisées",
+    "contact": "Me contacter",
+    "github": "Profil GitHub de Fitahiana",
+    "linkedin": "Profil LinkedIn de Fitahiana",
+    "portraitProfessionalAlt": "Portrait professionnel de Fitahiana"
+  },
+  "about": {
+    "eyebrow": "À propos",
+    "title": "Des idées concrètes, du code bien pensé.",
+    "description": "Mon parcours m’amène à explorer les différentes étapes de création d’un produit numérique.",
+    "paragraphs": {
+      "first": "Développeur Full Stack ayant suivi une formation en informatique à IT University, je m’intéresse à la conception et au développement d’applications web et mobiles répondant à des besoins concrets.",
+      "second": "Mon parcours académique et mon expérience en entreprise m’ont permis de travailler sur différentes technologies frontend et backend, de concevoir des API, de gérer des bases de données et de déployer des applications.",
+      "third": "Curieux et rigoureux, je cherche constamment à approfondir mes compétences techniques et à construire des solutions performantes, maintenables et adaptées aux besoins des utilisateurs."
+    },
+    "highlights": {
+      "education": {
+        "title": "Formation en informatique",
+        "description": "Parcours en informatique à IT University."
+      },
+      "company": {
+        "title": "Expérience en entreprise",
+        "description": "Expérience professionnelle chez TEKO Consulting."
+      },
+      "specialization": {
+        "title": "Développement Full Stack",
+        "description": "Conception d’API, gestion de bases de données et déploiement d’applications, du frontend au backend."
+      },
+      "platforms": {
+        "title": "Web et mobile",
+        "description": "Conception et développement d’applications pour les usages web et mobiles."
+      },
+      "interests": {
+        "title": "Automatisation et nouvelles technologies",
+        "description": "Curieux des outils qui simplifient les processus et des nouvelles approches techniques."
+      },
+      "opportunities": {
+        "title": "Ouvert aux opportunités",
+        "description": "À la recherche de nouvelles opportunités professionnelles pour contribuer à des projets concrets."
+      }
+    }
+  },
+  "skills": {
+    "eyebrow": "Compétences",
+    "title": "Un éventail de compétences techniques.",
+    "description": "Les outils et pratiques que j’utilise pour concevoir, développer et faire évoluer des applications.",
+    "classificationNote": "Les compétences sont regroupées par domaine. Leur niveau de maîtrise sera précisé au fur et à mesure, sans estimation arbitraire.",
+    "classification": {
+      "primary": "Compétence principale",
+      "practiced": "Technologie pratiquée",
+      "deepening": "En approfondissement"
+    },
+    "items": {
+      "restApi": "API REST",
+      "layeredArchitecture": "Architecture multicouche",
+      "automatedTesting": "Tests automatisés",
+      "databaseModeling": "Modélisation de bases de données"
+    },
+    "categories": {
+      "languages": {
+        "title": "Langages",
+        "description": "Langages utilisés pour construire les applications et manipuler les données."
+      },
+      "frontend": {
+        "title": "Frontend",
+        "description": "Interfaces web accessibles et adaptatives."
+      },
+      "backend": {
+        "title": "Backend",
+        "description": "Services, logique métier et API."
+      },
+      "mobile": {
+        "title": "Mobile",
+        "description": "Développement d’applications mobiles."
+      },
+      "databases": {
+        "title": "Bases de données",
+        "description": "Stockage, requêtes et modélisation des données."
+      },
+      "devops": {
+        "title": "DevOps et outils",
+        "description": "Outils de versionnement, d’environnement et de conteneurisation."
+      },
+      "automation": {
+        "title": "Automatisation",
+        "description": "Automatisation de tâches et de flux de travail."
+      },
+      "architecture": {
+        "title": "Architecture et pratiques",
+        "description": "Principes de conception, sécurité et qualité logicielle."
+      }
+    }
+  },
+  "projects": {
+    "eyebrow": "Projets",
+    "title": "Mes réalisations",
+    "description": "Un projet de fin d’études individuel consacré à la réservation de taxi-brousse et à la gestion des coopératives.",
+    "categories": {
+      "full-stack": "Full Stack",
+      "web": "Web",
+      "mobile": "Mobile"
+    },
+    "featured": "Projet phare",
+    "imageLabel": "Capture réelle",
+    "viewProject": "Voir le projet",
+    "viewSource": "Code source",
+    "viewDemo": "Voir la démonstration",
+    "notFound": {
+      "title": "Projet introuvable",
+      "description": "Cette étude de cas n’existe pas ou n’est plus disponible.",
+      "back": "Revenir aux projets"
+    },
+    "details": {
+      "back": "Retour aux projets",
+      "year": "Année",
+      "projectType": "Type",
+      "institution": "Établissement",
+      "hostOrganization": "Entreprise d'accueil",
+      "status": "Statut",
+      "video": "Démonstration vidéo",
+      "context": "Contexte",
+      "problem": "Problématique",
+      "analysisMethod": "Démarche d’analyse",
+      "objectives": "Objectifs",
+      "features": "Fonctionnalités réalisées",
+      "architecture": "Architecture technique",
+      "technologies": "Technologies utilisées",
+      "challenges": "Défis techniques et solutions",
+      "challenge": "Défi",
+      "solution": "Solution",
+      "contribution": "Ma contribution",
+      "limitations": "Limites du projet",
+      "gallery": "Captures d’écran",
+      "openImage": "Agrandir l'image",
+      "github": "Voir le dépôt GitHub",
+      "youtube": "Regarder sur YouTube"
+    },
+    "featureGroups": {
+      "frontoffice": "Frontoffice web",
+      "backoffice": "Backoffice",
+      "mobile": "Application mobile"
+    },
+    "gallery": {
+      "close": "Fermer",
+      "previous": "Image précédente",
+      "next": "Image suivante",
+      "categories": {
+        "all": "Toutes",
+        "frontoffice": "Frontoffice web",
+        "backoffice": "Backoffice",
+        "mobile": "Application mobile"
+      }
+    },
+    "technologyGroups": {
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "mobile": "Mobile",
+      "database": "Base de données",
+      "security": "Sécurité",
+      "environment": "Environnement et démonstration",
+      "tests": "Tests"
+    },
+    "architecture": {
+      "description": "Les clients web et mobile consomment la même API. Les règles métier et contrôles sont centralisés dans le backend.",
+      "clients": "Applications clientes",
+      "backend": "API et règles métier",
+      "businessRules": "Règles métier centralisées",
+      "services": "Données et services externes"
+    },
+    "videoPlayer": {
+      "play": "Lire la démonstration",
+      "directLink": "Regarder directement sur YouTube",
+      "error": "La vidéo n’est pas disponible dans le lecteur pour le moment.",
+      "fallback": "Aperçu temporaire de la démonstration vidéo"
+    }
+  },
+  "experience": {
+    "eyebrow": "Parcours",
+    "title": "Expérience professionnelle",
+    "description": "Une expérience en entreprise et un projet de soutenance mené au cours de mon stage.",
+    "role": "Développeur Full Stack",
+    "period": "4 août – 3 novembre 2026",
+    "duration": "Durée : {months} mois",
+    "locations": {
+      "antananarivo": "Antananarivo, Madagascar"
+    },
+    "contractTypes": {
+      "internship": "Stage"
+    },
+    "companyActivitiesTitle": "Activités sur les projets de l’entreprise",
+    "projectActivitiesTitle": "Projet de soutenance · Coopérative",
+    "technologiesTitle": "Technologies utilisées",
+    "viewProject": "Découvrir le projet",
+    "activities": {
+      "company-web-projects": "Participation au développement de projets web de l’entreprise.",
+      "company-technologies": "Utilisation de PrestaShop, Symfony et Laravel dans le cadre des activités du stage.",
+      "requirements-design": "Analyse des besoins et conception de la plateforme de réservation et de gestion des coopératives.",
+      "database-modeling": "Modélisation de la base de données PostgreSQL.",
+      "rest-api": "Développement d’une API REST avec FastAPI.",
+      "web-interfaces": "Développement des interfaces frontoffice et backoffice avec Vue.js et TypeScript.",
+      "mobile-app": "Développement de l’application mobile avec Flutter.",
+      "auth-access-control": "Implémentation de l’authentification et de la gestion des rôles et permissions.",
+      "containerization": "Conteneurisation de l’application avec Docker.",
+      "testing-demo-deployment": "Tests et déploiement dans un environnement de démonstration."
+    },
+    "contractTypeLabel": "Type de contrat"
+  },
+  "education": {
+    "eyebrow": "Formation",
+    "title": "Formation académique",
+    "description": "Mon parcours en informatique à IT University.",
+    "program": "Licence en informatique",
+    "academicYearLabel": "Année universitaire",
+    "optionLabel": "Option",
+    "option": "Bases de données et réseaux",
+    "defenseLabel": "Soutenance du projet de fin d’études",
+    "defenseDate": "Novembre 2026",
+    "domainsTitle": "Domaines étudiés",
+    "finalProjectLabel": "Projet de fin d’études",
+    "finalProjectTitle": "Plateforme web et mobile de réservation de taxi-brousse et de gestion des coopératives.",
+    "viewProject": "Voir le projet",
+    "domains": {
+      "web-software-development": "Développement web et logiciel",
+      "object-oriented-programming": "Programmation orientée objet",
+      "design-modeling": "Conception et modélisation",
+      "relational-databases": "Bases de données relationnelles",
+      "application-architecture": "Architecture des applications",
+      "api-development": "Développement d’API"
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Construisons quelque chose ensemble.",
+    "description": "Je suis disponible pour de nouvelles opportunités professionnelles en développement Full Stack ainsi que pour des collaborations sur des projets web et mobiles.",
+    "invitation": "Pour échanger au sujet d’une opportunité ou d’un projet, retrouvez-moi sur GitHub.",
+    "channelsTitle": "Me contacter",
+    "github": "GitHub",
+    "email": "Courriel",
+    "linkedin": "LinkedIn",
+    "location": "Localisation",
+    "cv": "Télécharger mon CV",
+    "phone": "Téléphone",
+    "whatsapp": "WhatsApp",
+    "emailAction": "Envoyer un courriel",
+    "copyEmail": "Copier l’adresse",
+    "emailCopied": "Adresse courriel copiée",
+    "copyFailed": "Copie impossible ; sélectionnez et copiez l’adresse.",
+    "call": "Appeler",
+    "whatsappDescription": "Ouvrir une conversation WhatsApp.",
+    "startConversation": "Démarrer une conversation",
+    "githubAction": "Voir le profil GitHub",
+    "viewMap": "Voir sur la carte",
+    "cvDescription": "Consulter ou télécharger mon CV.",
+    "viewCv": "Consulter",
+    "downloadCv": "Télécharger",
+    "linkedinAction": "Voir le profil LinkedIn"
+  },
+  "footer": {
+    "role": "Développeur Full Stack",
+    "description": "Je conçois des applications web et mobiles modernes, performantes et maintenables.",
+    "quickLinks": "Navigation rapide",
+    "networks": "Contact et liens",
+    "education": "Formation",
+    "backToTop": "Retour en haut",
+    "copyright": "Fitahiana. Tous droits réservés."
+  }
+}

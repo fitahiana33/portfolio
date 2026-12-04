@@ -1,0 +1,300 @@
+{
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact",
+    "main": "Main navigation",
+    "mobile": "Mobile navigation",
+    "comingSoon": "This section will be available soon",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "language": "Language",
+    "french": "French",
+    "english": "English"
+  },
+  "theme": {
+    "choose": "Choose theme",
+    "light": "Light theme",
+    "dark": "Dark theme",
+    "system": "System theme"
+  },
+  "hero": {
+    "availability": "Available for new opportunities",
+    "greeting": "Hello, I’m",
+    "role": "Full Stack Developer",
+    "description": "I design and build modern, performant, and maintainable web and mobile applications, from the user interface through to the backend.",
+    "projects": "View my projects",
+    "cv": "Download my CV",
+    "cvUnavailable": "CV coming soon",
+    "locationPrefix": "Based in",
+    "portraitAlt": "Neutral placeholder illustration for Fitahiana’s profile photo",
+    "technologyStack": "Technologies used",
+    "contact": "Contact me",
+    "github": "Fitahiana’s GitHub profile",
+    "linkedin": "Fitahiana’s LinkedIn profile",
+    "portraitProfessionalAlt": "Professional portrait of Fitahiana"
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "Practical ideas, thoughtfully built.",
+    "description": "My path has led me to explore the different stages of creating a digital product.",
+    "paragraphs": {
+      "first": "As a Full Stack Developer with a background in computer science at IT University, I am interested in designing and building web and mobile applications that address real needs.",
+      "second": "My academic background and professional experience have allowed me to work with different frontend and backend technologies, design APIs, manage databases, and deploy applications.",
+      "third": "Curious and detail-oriented, I continually deepen my technical skills and build performant, maintainable solutions that meet users’ needs."
+    },
+    "highlights": {
+      "education": {
+        "title": "Computer science studies",
+        "description": "Computer science studies at IT University."
+      },
+      "company": {
+        "title": "Professional experience",
+        "description": "Professional experience at TEKO Consulting."
+      },
+      "specialization": {
+        "title": "Full Stack development",
+        "description": "Designing APIs, managing databases, and deploying applications from frontend to backend."
+      },
+      "platforms": {
+        "title": "Web and mobile",
+        "description": "Designing and building applications for web and mobile use."
+      },
+      "interests": {
+        "title": "Automation and new technologies",
+        "description": "Interested in tools that simplify processes and emerging technical approaches."
+      },
+      "opportunities": {
+        "title": "Open to opportunities",
+        "description": "Looking for new professional opportunities to contribute to practical projects."
+      }
+    }
+  },
+  "skills": {
+    "eyebrow": "Skills",
+    "title": "A broad range of technical skills.",
+    "description": "Tools and practices I use to design, build, and evolve applications.",
+    "classificationNote": "Skills are grouped by domain. Proficiency will be clarified over time without arbitrary estimates.",
+    "classification": {
+      "primary": "Core skill",
+      "practiced": "Practiced technology",
+      "deepening": "Currently deepening"
+    },
+    "items": {
+      "restApi": "REST APIs",
+      "layeredArchitecture": "Layered architecture",
+      "automatedTesting": "Automated testing",
+      "databaseModeling": "Database modeling"
+    },
+    "categories": {
+      "languages": {
+        "title": "Languages",
+        "description": "Languages used to build applications and work with data."
+      },
+      "frontend": {
+        "title": "Frontend",
+        "description": "Accessible, responsive web interfaces."
+      },
+      "backend": {
+        "title": "Backend",
+        "description": "Services, business logic, and APIs."
+      },
+      "mobile": {
+        "title": "Mobile",
+        "description": "Mobile application development."
+      },
+      "databases": {
+        "title": "Databases",
+        "description": "Data storage, queries, and modeling."
+      },
+      "devops": {
+        "title": "DevOps and tools",
+        "description": "Version control, environment, and containerization tools."
+      },
+      "automation": {
+        "title": "Automation",
+        "description": "Task and workflow automation."
+      },
+      "architecture": {
+        "title": "Architecture and practices",
+        "description": "Design principles, security, and software quality."
+      }
+    }
+  },
+  "projects": {
+    "eyebrow": "Projects",
+    "title": "My work",
+    "description": "An individual final-year project focused on bush taxi bookings and cooperative management.",
+    "categories": {
+      "full-stack": "Full Stack",
+      "web": "Web",
+      "mobile": "Mobile"
+    },
+    "featured": "Featured project",
+    "imageLabel": "Real project screenshot",
+    "viewProject": "View project",
+    "viewSource": "Source code",
+    "viewDemo": "Watch the demo",
+    "notFound": {
+      "title": "Project not found",
+      "description": "This case study does not exist or is no longer available.",
+      "back": "Back to projects"
+    },
+    "details": {
+      "back": "Back to projects",
+      "year": "Year",
+      "projectType": "Type",
+      "institution": "Institution",
+      "hostOrganization": "Host organization",
+      "status": "Status",
+      "video": "Demo video",
+      "context": "Context",
+      "problem": "Problem",
+      "analysisMethod": "Research approach",
+      "objectives": "Objectives",
+      "features": "Implemented features",
+      "architecture": "Technical architecture",
+      "technologies": "Technologies used",
+      "challenges": "Technical challenges and solutions",
+      "challenge": "Challenge",
+      "solution": "Solution",
+      "contribution": "My contribution",
+      "limitations": "Project limitations",
+      "gallery": "Screenshots",
+      "openImage": "Enlarge image",
+      "github": "View GitHub repository",
+      "youtube": "Watch on YouTube"
+    },
+    "featureGroups": {
+      "frontoffice": "Web front office",
+      "backoffice": "Back office",
+      "mobile": "Mobile application"
+    },
+    "gallery": {
+      "close": "Close",
+      "previous": "Previous image",
+      "next": "Next image",
+      "categories": {
+        "all": "All",
+        "frontoffice": "Web front office",
+        "backoffice": "Back office",
+        "mobile": "Mobile application"
+      }
+    },
+    "technologyGroups": {
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "mobile": "Mobile",
+      "database": "Database",
+      "security": "Security",
+      "environment": "Environment and demo deployment",
+      "tests": "Testing"
+    },
+    "architecture": {
+      "description": "The web and mobile clients consume the same API. Business rules and checks are centralized in the backend.",
+      "clients": "Client applications",
+      "backend": "API and business rules",
+      "businessRules": "Centralized business rules",
+      "services": "Data and external services"
+    },
+    "videoPlayer": {
+      "play": "Play project demo",
+      "directLink": "Watch directly on YouTube",
+      "error": "The video is currently unavailable in the embedded player.",
+      "fallback": "Temporary preview for the demo video"
+    }
+  },
+  "experience": {
+    "eyebrow": "Career",
+    "title": "Professional experience",
+    "description": "Professional experience and a final-year defense project completed during my internship.",
+    "role": "Full Stack Developer",
+    "period": "August 4 – November 3, 2026",
+    "duration": "Duration: {months} months",
+    "locations": {
+      "antananarivo": "Antananarivo, Madagascar"
+    },
+    "contractTypes": {
+      "internship": "Internship"
+    },
+    "companyActivitiesTitle": "Company project activities",
+    "projectActivitiesTitle": "Final-year defense project · Cooperative",
+    "technologiesTitle": "Technologies used",
+    "viewProject": "Explore the project",
+    "activities": {
+      "company-web-projects": "Contributed to the company’s web projects.",
+      "company-technologies": "Used PrestaShop, Symfony, and Laravel as part of the internship activities.",
+      "requirements-design": "Analyzed requirements and designed the booking and cooperative management platform.",
+      "database-modeling": "Modeled the PostgreSQL database.",
+      "rest-api": "Developed a REST API with FastAPI.",
+      "web-interfaces": "Developed the front office and back office interfaces with Vue.js and TypeScript.",
+      "mobile-app": "Developed the mobile application with Flutter.",
+      "auth-access-control": "Implemented authentication and role and permission management.",
+      "containerization": "Containerized the application with Docker.",
+      "testing-demo-deployment": "Tested and deployed the application in a demonstration environment."
+    },
+    "contractTypeLabel": "Contract type"
+  },
+  "education": {
+    "eyebrow": "Education",
+    "title": "Academic background",
+    "description": "My computer science studies at IT University.",
+    "program": "Computer Science degree program",
+    "academicYearLabel": "Academic year",
+    "optionLabel": "Specialization",
+    "option": "Databases and Networks",
+    "defenseLabel": "Final-year project defense",
+    "defenseDate": "November 2026",
+    "domainsTitle": "Areas of study",
+    "finalProjectLabel": "Final-year project",
+    "finalProjectTitle": "Web and mobile platform for bush taxi bookings and cooperative management.",
+    "viewProject": "View project",
+    "domains": {
+      "web-software-development": "Web and software development",
+      "object-oriented-programming": "Object-oriented programming",
+      "design-modeling": "Design and modeling",
+      "relational-databases": "Relational databases",
+      "application-architecture": "Application architecture",
+      "api-development": "API development"
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let’s build something together.",
+    "description": "I am available for new Full Stack development opportunities and collaborations on web and mobile projects.",
+    "invitation": "To discuss an opportunity or project, reach me on GitHub.",
+    "channelsTitle": "Get in touch",
+    "github": "GitHub",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "location": "Location",
+    "cv": "Download my CV",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+    "emailAction": "Send an email",
+    "copyEmail": "Copy email address",
+    "emailCopied": "Email address copied",
+    "copyFailed": "Copy failed; select and copy the address.",
+    "call": "Call",
+    "whatsappDescription": "Open a WhatsApp conversation.",
+    "startConversation": "Start a conversation",
+    "githubAction": "View GitHub profile",
+    "viewMap": "View on map",
+    "cvDescription": "View or download my CV.",
+    "viewCv": "View CV",
+    "downloadCv": "Download",
+    "linkedinAction": "View LinkedIn profile"
+  },
+  "footer": {
+    "role": "Full Stack Developer",
+    "description": "I build modern, performant, and maintainable web and mobile applications.",
+    "quickLinks": "Quick links",
+    "networks": "Contact and links",
+    "education": "Education",
+    "backToTop": "Back to top",
+    "copyright": "Fitahiana. All rights reserved."
+  }
+}
