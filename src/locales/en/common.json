@@ -40,36 +40,19 @@
   "about": {
     "eyebrow": "About",
     "title": "Practical ideas, thoughtfully built.",
-    "description": "My path has led me to explore the different stages of creating a digital product.",
-    "paragraphs": {
-      "first": "As a Full Stack Developer with a background in computer science at IT University, I am interested in designing and building web and mobile applications that address real needs.",
-      "second": "My academic background and professional experience have allowed me to work with different frontend and backend technologies, design APIs, manage databases, and deploy applications.",
-      "third": "Curious and detail-oriented, I continually deepen my technical skills and build performant, maintainable solutions that meet users’ needs."
-    },
+    "description": "I build applications end to end, connecting interfaces, business logic, and data to address practical needs.",
     "highlights": {
-      "education": {
-        "title": "Computer science studies",
-        "description": "Computer science studies at IT University."
-      },
-      "company": {
-        "title": "Professional experience",
-        "description": "Professional experience at TEKO Consulting."
-      },
       "specialization": {
         "title": "Full Stack development",
-        "description": "Designing APIs, managing databases, and deploying applications from frontend to backend."
+        "description": "Connecting interfaces, APIs, and data in maintainable web and mobile applications."
       },
       "platforms": {
-        "title": "Web and mobile",
-        "description": "Designing and building applications for web and mobile use."
+        "title": "End-to-end delivery",
+        "description": "From understanding needs to interfaces, backend services, and demo deployment."
       },
       "interests": {
-        "title": "Automation and new technologies",
-        "description": "Interested in tools that simplify processes and emerging technical approaches."
-      },
-      "opportunities": {
-        "title": "Open to opportunities",
-        "description": "Looking for new professional opportunities to contribute to practical projects."
+        "title": "Quality and continuous learning",
+        "description": "Interested in automation, sound engineering practices, and useful technologies."
       }
     }
   },
@@ -135,6 +118,9 @@
     },
     "featured": "Featured project",
     "imageLabel": "Real project screenshot",
+    "caseStudy": "Case study",
+    "problem": "The challenge",
+    "contribution": "My contribution",
     "viewProject": "View project",
     "viewSource": "Source code",
     "viewDemo": "Watch the demo",
@@ -145,6 +131,7 @@
     },
     "details": {
       "back": "Back to projects",
+      "contents": "Case study contents",
       "year": "Year",
       "projectType": "Type",
       "institution": "Institution",
@@ -222,6 +209,7 @@
     },
     "companyActivitiesTitle": "Company project activities",
     "projectActivitiesTitle": "Final-year defense project · Cooperative",
+    "projectSummary": "Individual final-year project: requirements analysis, web and mobile development, and deployment to a demonstration environment.",
     "technologiesTitle": "Technologies used",
     "viewProject": "Explore the project",
     "activities": {
@@ -265,7 +253,7 @@
     "eyebrow": "Contact",
     "title": "Let’s build something together.",
     "description": "I am available for new Full Stack development opportunities and collaborations on web and mobile projects.",
-    "invitation": "To discuss an opportunity or project, reach me on GitHub.",
+    "invitation": "For a professional opportunity or collaboration, email me directly using the address below.",
     "channelsTitle": "Get in touch",
     "github": "GitHub",
     "email": "Email",

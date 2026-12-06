@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">GasyFrame Java MVC framework</title>
+  <desc id="desc">Technical diagram showing HTTP request, FrontServlet, controller and JSP or JSON response.</desc>
+  <rect width="1600" height="900" fill="#0f172a"/>
+  <circle cx="1350" cy="120" r="260" fill="#4f46e5" opacity=".18"/>
+  <circle cx="180" cy="820" r="300" fill="#818cf8" opacity=".1"/>
+  <text x="120" y="170" fill="#a5b4fc" font-family="ui-monospace,monospace" font-size="26" letter-spacing="6">JAVA WEB TOOLKIT</text>
+  <text x="120" y="270" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="92" font-weight="700">GasyFrame</text>
+  <text x="124" y="330" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="30">A lightweight MVC framework built from the inside out.</text>
+  <g font-family="system-ui,sans-serif" font-size="25" text-anchor="middle">
+    <rect x="120" y="520" width="250" height="110" rx="18" fill="#1e293b" stroke="#818cf8" stroke-width="2"/><text x="245" y="585" fill="#f8fafc">HTTP request</text>
+    <rect x="470" y="520" width="250" height="110" rx="18" fill="#312e81" stroke="#a5b4fc" stroke-width="2"/><text x="595" y="585" fill="#fff">FrontServlet</text>
+    <rect x="820" y="520" width="250" height="110" rx="18" fill="#1e293b" stroke="#818cf8" stroke-width="2"/><text x="945" y="585" fill="#f8fafc">Controller</text>
+    <rect x="1170" y="520" width="300" height="110" rx="18" fill="#1e293b" stroke="#818cf8" stroke-width="2"/><text x="1320" y="585" fill="#f8fafc">JSP · JSON</text>
+  </g>
+  <g stroke="#a5b4fc" stroke-width="4" fill="none"><path d="M370 575h90"/><path d="M720 575h90"/><path d="M1070 575h90"/></g>
+  <g fill="#a5b4fc"><path d="m450 563 20 12-20 12z"/><path d="m800 563 20 12-20 12z"/><path d="m1150 563 20 12-20 12z"/></g>
+  <text x="120" y="760" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="23">annotations · reflection · routing · sessions · roles · uploads</text>
+</svg>

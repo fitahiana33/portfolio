@@ -70,7 +70,7 @@ export function Navbar() {
                   href={pathname === "/" ? `#${section.id}` : `/#${section.id}`}
                   aria-current={pathname === "/" && activeSection === section.id ? "location" : undefined}
                   onClick={() => setMenuOpen(false)}
-                  className="block min-h-11 rounded-lg px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-surface-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring aria-[current=location]:bg-surface-muted aria-[current=location]:text-foreground"
+                  className="relative block min-h-11 rounded-lg px-3 py-2 text-sm font-medium text-muted-foreground transition-colors after:absolute after:inset-x-3 after:bottom-1 after:h-0.5 after:scale-x-0 after:rounded-full after:bg-primary after:transition-transform hover:bg-surface-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring aria-[current=location]:bg-primary/[0.06] aria-[current=location]:text-primary aria-[current=location]:after:scale-x-100"
                 >
                   {label}
                 </a>
@@ -91,7 +91,7 @@ export function Navbar() {
   );
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border/70 bg-background/80 shadow-sm shadow-foreground/[0.02] backdrop-blur-2xl">
+    <header className="sticky top-0 z-40 border-b border-border/70 bg-background/90 backdrop-blur-xl">
       <Container size="wide">
         <div className="flex min-h-[68px] items-center justify-between gap-2 sm:min-h-[76px] sm:gap-4">
           <a
@@ -100,7 +100,7 @@ export function Navbar() {
             aria-label={`Fitahiana — ${dictionary.navigation.home}`}
             className="group inline-flex shrink-0 items-center gap-2 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
           >
-            <span className="flex size-9 items-center justify-center rounded-xl bg-primary font-mono text-sm font-semibold text-primary-foreground shadow-md shadow-primary/20 transition-transform group-hover:-rotate-3">F.</span>
+            <span className="flex size-9 items-center justify-center rounded-lg bg-foreground font-mono text-sm font-semibold text-background transition-colors group-hover:bg-primary group-hover:text-primary-foreground">F.</span>
             <span className="hidden text-[15px] font-semibold tracking-[-0.02em] sm:inline">Fitahiana<span className="text-primary">.</span></span>
           </a>
 
@@ -134,7 +134,7 @@ export function Navbar() {
           </div>
         </div>
 
-        <div id="mobile-navigation" hidden={!menuOpen} className="fixed inset-x-0 top-[68px] z-50 max-h-[calc(100svh-68px)] overflow-y-auto border-t border-border bg-background/98 px-4 py-5 shadow-xl backdrop-blur-2xl lg:hidden sm:top-[76px] sm:max-h-[calc(100svh-76px)]">
+        <div id="mobile-navigation" data-open={menuOpen} aria-hidden={!menuOpen} inert={!menuOpen} className="invisible fixed inset-x-0 top-[68px] z-50 max-h-[calc(100svh-68px)] -translate-y-2 overflow-y-auto border-t border-border bg-background/98 px-4 py-5 opacity-0 shadow-xl backdrop-blur-2xl transition-[opacity,transform,visibility] duration-200 data-[open=true]:visible data-[open=true]:translate-y-0 data-[open=true]:opacity-100 lg:hidden sm:top-[76px] sm:max-h-[calc(100svh-76px)]">
             {nav(true)}
         </div>
       </Container>

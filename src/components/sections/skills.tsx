@@ -32,21 +32,21 @@ export function Skills() {
   const copy = dictionary.skills;
 
   return (
-    <section id="skills" aria-label={copy.title} className="scroll-mt-24 border-t border-border/70 bg-surface/45 py-20 sm:scroll-mt-28 sm:py-28 lg:py-32">
+    <section id="skills" aria-label={copy.title} className="scroll-mt-24 border-t border-border/70 bg-surface/45 py-12 sm:scroll-mt-28 sm:py-16 lg:py-24">
       <Container size="wide">
         <FadeUp>
           <SectionHeading eyebrow={copy.eyebrow} title={copy.title} description={copy.description} />
         </FadeUp>
 
-        <Stagger className="mt-10 grid auto-rows-fr grid-cols-1 gap-4 sm:grid-cols-2 lg:mt-14 lg:grid-cols-4">
+        <Stagger className="mt-8 grid auto-rows-fr grid-cols-1 gap-4 md:grid-cols-2 lg:mt-12 lg:grid-cols-3">
           {skills.map((category) => {
             const Icon = icons[category.id];
             const categoryCopy = copy.categories[category.id];
-            const span = category.size === "wide" ? "sm:col-span-2" : "";
+            const span = category.size === "wide" ? "md:col-span-2" : "";
 
             return (
               <StaggerItem key={category.id} className={span}>
-                <Card variant="bento" className="group h-full min-h-52 transition-all duration-300 hover:-translate-y-1 hover:border-primary/35 hover:shadow-xl hover:shadow-primary/[0.06]">
+                <Card variant="bento" className="group h-full min-h-52 border-border/80 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/35 hover:shadow-xl hover:shadow-primary/[0.06]">
                   <div className="flex items-start gap-3">
                     <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-border bg-background text-primary transition-colors group-hover:border-primary/30 group-hover:bg-primary/5">
                       <Icon size={19} strokeWidth={1.8} aria-hidden="true" />
@@ -66,7 +66,7 @@ export function Skills() {
                           key={skill.name}
                           variant={skill.classification ? classificationVariants[skill.classification] : "outline"}
                           aria-label={skill.classification ? `${skillName} — ${copy.classification[skill.classification]}` : undefined}
-                          className="gap-1.5 bg-background font-mono text-[11px] font-normal"
+                          className="gap-2 bg-background px-2.5 py-1.5 text-xs font-medium"
                         >
                           {skill.logo && <span className="flex size-5 shrink-0 items-center justify-center rounded bg-white p-0.5 ring-1 ring-border/60"><Image src={skill.logo} alt="" width={16} height={16} aria-hidden="true" className="size-full object-contain" /></span>}
                           {skillName}

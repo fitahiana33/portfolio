@@ -15,13 +15,13 @@ export function Experience() {
   const copy = dictionary.experience;
 
   return (
-    <section id="experience" aria-label={copy.title} className="scroll-mt-24 border-t border-border/70 py-20 sm:scroll-mt-28 sm:py-28 lg:py-32">
+    <section id="experience" aria-label={copy.title} className="scroll-mt-24 border-t border-border/70 py-12 sm:scroll-mt-28 sm:py-16 lg:py-24">
       <Container size="wide">
         <FadeUp>
           <SectionHeading eyebrow={copy.eyebrow} title={copy.title} description={copy.description} />
         </FadeUp>
 
-        <div className="relative mt-10 pl-7 sm:mt-14 sm:pl-10">
+        <div className="relative mt-8 pl-7 sm:mt-12 sm:pl-10">
           <div aria-hidden="true" className="absolute bottom-8 left-[9px] top-3 w-px bg-border sm:left-[13px]" />
           <span aria-hidden="true" className="absolute left-0 top-2 flex size-5 items-center justify-center rounded-full border-4 border-background bg-primary sm:size-7" />
 
@@ -51,10 +51,8 @@ export function Experience() {
 
               <section aria-labelledby="experience-project-activities">
                 <h4 id="experience-project-activities" className="flex items-center gap-2 text-sm font-semibold"><CodeXml size={17} className="text-primary" aria-hidden="true" />{copy.projectActivitiesTitle}</h4>
-                <ul className="mt-4 space-y-3">
-                  {experience.projectActivityKeys.map((key) => <li key={key} className="flex gap-3 text-sm leading-6 text-muted-foreground"><span className="mt-2 size-1.5 shrink-0 rounded-full bg-primary" aria-hidden="true" />{copy.activities[key]}</li>)}
-                </ul>
-                <Link href={experience.projectHref} className="mt-5 inline-flex min-h-10 items-center gap-2 rounded-lg text-sm font-medium text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
+                <p className="mt-4 text-sm leading-6 text-muted-foreground">{copy.projectSummary}</p>
+                <Link href={experience.projectHref} className="mt-3 inline-flex min-h-10 items-center gap-2 rounded-lg text-sm font-medium text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
                   {copy.viewProject}<ArrowUpRight size={16} aria-hidden="true" />
                 </Link>
               </section>

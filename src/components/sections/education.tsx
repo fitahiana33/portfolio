@@ -15,13 +15,13 @@ export function Education() {
   const copy = dictionary.education;
 
   return (
-    <section id="education" aria-label={copy.title} className="scroll-mt-24 border-t border-border/70 bg-surface/45 py-20 sm:scroll-mt-28 sm:py-28 lg:py-32">
+    <section id="education" aria-label={copy.title} className="scroll-mt-24 border-t border-border/70 bg-surface/45 py-12 sm:scroll-mt-28 sm:py-16 lg:py-24">
       <Container size="wide">
         <FadeUp>
           <SectionHeading eyebrow={copy.eyebrow} title={copy.title} description={copy.description} />
         </FadeUp>
 
-        <Card variant="bento" className="mt-10 overflow-hidden border-border/80 p-0 sm:mt-14">
+        <Card variant="bento" className="mt-8 overflow-hidden border-border/80 p-0 sm:mt-12">
           <div className="grid lg:grid-cols-[0.9fr_1.1fr]">
             <div className="border-b border-border bg-primary/[0.035] p-6 sm:p-8 lg:border-b-0 lg:border-r lg:p-10">
               <span className="flex size-12 items-center justify-center rounded-2xl border border-primary/20 bg-primary/10 text-primary"><GraduationCap size={23} strokeWidth={1.8} aria-hidden="true" /></span>
@@ -40,11 +40,10 @@ export function Education() {
               <div className="mt-5 flex flex-wrap gap-2">
                 {education.topicKeys.map((key) => <Badge key={key} variant="outline" className="bg-background px-3 py-1.5 text-xs">{copy.domains[key]}</Badge>)}
               </div>
-              <div className="mt-8 rounded-xl border border-border bg-background p-5">
+              <div className="mt-8 border-t border-border pt-6">
                 <p className="font-mono text-[11px] font-medium uppercase tracking-wide text-muted-foreground">{copy.finalProjectLabel}</p>
-                <p className="mt-2 leading-6">{copy.finalProjectTitle}</p>
-                <Link href={education.projectHref} className="mt-3 inline-flex min-h-10 items-center gap-2 rounded-lg text-sm font-medium text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
-                  {copy.viewProject}<ArrowUpRight size={16} aria-hidden="true" />
+                <Link href={education.projectHref} className="mt-2 inline-flex min-h-10 max-w-2xl items-center gap-2 text-sm font-medium leading-6 text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
+                  <span>{copy.finalProjectTitle}</span><ArrowUpRight className="shrink-0" size={16} aria-hidden="true" />
                 </Link>
               </div>
             </div>

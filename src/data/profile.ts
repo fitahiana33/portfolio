@@ -15,7 +15,7 @@ export const profile = {
     github: "https://github.com/fitahiana33",
     linkedin: null,
     cv: "/documents/cv.pdf",
-    photo: "/images/profile/portrait.webp",
+    photo: "/images/profile/profil.jpeg",
     location: "https://www.openstreetmap.org/search?query=Antananarivo%2C%20Madagascar",
   },
   technologies: ["React", "Vue.js", "FastAPI", "PostgreSQL", "Docker"],

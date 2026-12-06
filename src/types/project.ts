@@ -73,7 +73,7 @@ export type Project = {
   gallery?: readonly ProjectImage[];
   links: {
     github: string;
-    youtube: string;
-    youtubeId: string;
+    youtube?: string;
+    youtubeId?: string;
   };
 };

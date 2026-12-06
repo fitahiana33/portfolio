@@ -12,13 +12,13 @@ export function Projects() {
   const copy = dictionary.projects;
 
   return (
-    <section id="projects" aria-label={copy.title} className="scroll-mt-24 border-t border-border/70 py-20 sm:scroll-mt-28 sm:py-28 lg:py-32">
+    <section id="projects" aria-label={copy.title} className="scroll-mt-24 border-t border-border/70 py-12 sm:scroll-mt-28 sm:py-16 lg:py-24">
       <Container size="wide">
         <FadeUp>
           <SectionHeading eyebrow={copy.eyebrow} title={copy.title} description={copy.description} />
         </FadeUp>
 
-        <div className="mt-10 sm:mt-14">
+        <div className="mt-8 sm:mt-12">
           {projects.map((project) => <ProjectCard key={project.id} project={project} locale={locale} copy={copy} />)}
         </div>
       </Container>

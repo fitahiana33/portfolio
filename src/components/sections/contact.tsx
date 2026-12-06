@@ -12,20 +12,27 @@ import { Container } from "@/components/ui/container";
 import { FadeUp } from "@/components/ui/motion";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { profile } from "@/data/profile";
+import { cn } from "@/lib/cn";
 
-function ContactCard({ icon: Icon, logo, title, detail, children }: {
+function ContactCard({ icon: Icon, logo, title, detail, children, className, featured = false }: {
   icon?: LucideIcon;
   logo?: string;
   title: string;
   detail: string;
   children: ReactNode;
+  className?: string;
+  featured?: boolean;
 }) {
   return (
-    <Card variant="bento" className="group flex h-full flex-col transition-all duration-300 hover:-translate-y-1 hover:border-primary/35 hover:shadow-xl hover:shadow-primary/[0.06]">
-      <span className="flex size-11 items-center justify-center rounded-2xl border border-primary/20 bg-primary/10 text-primary transition-colors group-hover:bg-primary/15">{logo ? <span className="flex size-6 items-center justify-center rounded bg-white p-0.5 ring-1 ring-border/60"><Image src={logo} alt="" width={20} height={20} aria-hidden="true" /></span> : Icon && <Icon size={19} aria-hidden="true" />}</span>
-      <h3 className="mt-5 font-semibold tracking-tight">{title}</h3>
-      <p className="mt-1 min-h-6 break-all text-sm text-muted-foreground">{detail}</p>
-      <div className="mt-5 flex flex-wrap gap-2">{children}</div>
+    <Card variant="bento" className={cn("group flex h-full flex-col transition-all duration-300 hover:-translate-y-1 hover:border-primary/35 hover:shadow-xl hover:shadow-primary/[0.06]", featured && "border-primary/35 bg-primary/[0.08] p-6 sm:p-8", className)}>
+      <div className={cn(featured && "sm:flex sm:items-center sm:gap-5")}>
+        <span className="flex size-11 shrink-0 items-center justify-center rounded-2xl border border-primary/20 bg-primary/10 text-primary transition-colors group-hover:bg-primary/15">{logo ? <span className="flex size-6 items-center justify-center rounded bg-white p-0.5 ring-1 ring-border/60"><Image src={logo} alt="" width={20} height={20} aria-hidden="true" /></span> : Icon && <Icon size={19} aria-hidden="true" />}</span>
+        <div className={cn(featured && "sm:min-w-0")}>
+          <h3 className={cn("font-semibold tracking-tight", featured ? "mt-4 text-xl sm:mt-0 sm:text-2xl" : "mt-5")}>{title}</h3>
+          <p className={cn("mt-1 break-all text-muted-foreground", featured ? "text-base sm:text-lg" : "min-h-6 text-sm")}>{detail}</p>
+        </div>
+      </div>
+      <div className={cn("mt-5 flex flex-wrap gap-2", featured && "sm:mt-6")}>{children}</div>
     </Card>
   );
 }
@@ -45,7 +52,7 @@ export function Contact({ cvHref }: { cvHref: string | null }) {
   }
 
   return (
-    <section id="contact" aria-label={copy.title} className="section-dark scroll-mt-24 border-t border-border/70 py-20 sm:scroll-mt-28 sm:py-28 lg:py-32">
+    <section id="contact" aria-label={copy.title} className="section-dark scroll-mt-24 border-t border-border/70 py-12 sm:scroll-mt-28 sm:py-16 lg:py-24">
       <Container size="wide">
         <FadeUp>
           <SectionHeading eyebrow={copy.eyebrow} title={copy.title} description={copy.description} />
@@ -55,9 +62,9 @@ export function Contact({ cvHref }: { cvHref: string | null }) {
           <p className="mt-8 max-w-3xl text-sm leading-6 text-muted-foreground sm:text-base">{copy.invitation}</p>
         </FadeUp>
 
-        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:mt-10 lg:grid-cols-3">
-          <FadeUp delay={0.06}>
-            <ContactCard icon={Mail} title={copy.email} detail={profile.contacts.email}>
+        <div className="mt-8 grid gap-4 md:grid-cols-2 lg:mt-10 lg:grid-cols-3">
+          <FadeUp delay={0.06} className="md:col-span-2">
+            <ContactCard featured icon={Mail} title={copy.email} detail={profile.contacts.email}>
               <ButtonLink href={`mailto:${profile.contacts.email}`} size="sm"><Mail size={15} aria-hidden="true" />{copy.emailAction}</ButtonLink>
               <Button type="button" variant="outline" size="sm" onClick={copyEmail}>
                 {emailCopyState === "copied" ? <Check size={15} aria-hidden="true" /> : <Copy size={15} aria-hidden="true" />}

@@ -7,13 +7,12 @@
   --background: #f8fafc;
   --surface: #ffffff;
   --surface-muted: #f1f5f9;
-  --foreground: #1e293b;
-  --primary: #2563eb;
+  --foreground: #0f172a;
+  --primary: #4f46e5;
   --primary-foreground: #ffffff;
   --muted-foreground: #64748b;
   --border: #e2e8f0;
-  --ring: #2563eb;
-  --accent-gold: #c9a227;
+  --ring: #4f46e5;
   --success: #15803d;
   --success-surface: #f0fdf4;
   --error: #b91c1c;
@@ -25,16 +24,15 @@
 
 .dark {
   color-scheme: dark;
-  --background: #0b1120;
-  --surface: #111827;
-  --surface-muted: #1f2937;
-  --foreground: #e5e7eb;
-  --primary: #60a5fa;
-  --primary-foreground: #0b1120;
-  --muted-foreground: #9ca3af;
-  --border: #293548;
-  --ring: #93c5fd;
-  --accent-gold: #d6b84b;
+  --background: #09090b;
+  --surface: #18181b;
+  --surface-muted: #27272a;
+  --foreground: #fafafa;
+  --primary: #818cf8;
+  --primary-foreground: #18181b;
+  --muted-foreground: #a1a1aa;
+  --border: #27272a;
+  --ring: #a5b4fc;
   --success: #4ade80;
   --success-surface: #052e16;
   --error: #f87171;
@@ -54,7 +52,6 @@
   --color-muted-foreground: var(--muted-foreground);
   --color-border: var(--border);
   --color-ring: var(--ring);
-  --color-accent-gold: var(--accent-gold);
   --color-success: var(--success);
   --color-success-surface: var(--success-surface);
   --color-error: var(--error);
@@ -83,7 +80,15 @@ body {
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background-image: radial-gradient(ellipse at 50% -18rem, color-mix(in srgb, var(--primary) 7%, transparent), transparent 42rem);
+}
+
+.hero-identity {
+  background: linear-gradient(145deg, color-mix(in srgb, var(--primary) 9%, var(--surface)), var(--surface-muted));
+}
+
+.hero-orbit {
+  border: 1px solid color-mix(in srgb, var(--primary) 18%, transparent);
+  box-shadow: 0 0 0 30px color-mix(in srgb, var(--primary) 3%, transparent), 0 0 0 70px color-mix(in srgb, var(--primary) 3%, transparent), 0 0 0 110px color-mix(in srgb, var(--primary) 2%, transparent);
 }
 
 .portfolio-grid {
@@ -97,15 +102,15 @@ body {
 
 .section-dark {
   color-scheme: dark;
-  --background: #0f172a;
-  --surface: #111c32;
-  --surface-muted: #1e293b;
-  --foreground: #f8fafc;
-  --primary: #60a5fa;
-  --primary-foreground: #0b1120;
+  --background: #09090b;
+  --surface: #18181b;
+  --surface-muted: #27272a;
+  --foreground: #fafafa;
+  --primary: #818cf8;
+  --primary-foreground: #18181b;
   --muted-foreground: #cbd5e1;
-  --border: #334155;
-  --ring: #93c5fd;
+  --border: #3f3f46;
+  --ring: #a5b4fc;
   --success: #4ade80;
   --success-surface: #052e16;
   background-color: var(--background);

@@ -40,36 +40,19 @@
   "about": {
     "eyebrow": "À propos",
     "title": "Des idées concrètes, du code bien pensé.",
-    "description": "Mon parcours m’amène à explorer les différentes étapes de création d’un produit numérique.",
-    "paragraphs": {
-      "first": "Développeur Full Stack ayant suivi une formation en informatique à IT University, je m’intéresse à la conception et au développement d’applications web et mobiles répondant à des besoins concrets.",
-      "second": "Mon parcours académique et mon expérience en entreprise m’ont permis de travailler sur différentes technologies frontend et backend, de concevoir des API, de gérer des bases de données et de déployer des applications.",
-      "third": "Curieux et rigoureux, je cherche constamment à approfondir mes compétences techniques et à construire des solutions performantes, maintenables et adaptées aux besoins des utilisateurs."
-    },
+    "description": "Je conçois des applications de bout en bout, en reliant interfaces, logique métier et données pour répondre à des besoins concrets.",
     "highlights": {
-      "education": {
-        "title": "Formation en informatique",
-        "description": "Parcours en informatique à IT University."
-      },
-      "company": {
-        "title": "Expérience en entreprise",
-        "description": "Expérience professionnelle chez TEKO Consulting."
-      },
       "specialization": {
         "title": "Développement Full Stack",
-        "description": "Conception d’API, gestion de bases de données et déploiement d’applications, du frontend au backend."
+        "description": "Je relie interface, API et données dans des applications web et mobiles maintenables."
       },
       "platforms": {
-        "title": "Web et mobile",
-        "description": "Conception et développement d’applications pour les usages web et mobiles."
+        "title": "Conception de bout en bout",
+        "description": "De l’analyse du besoin aux interfaces, au backend et au déploiement de démonstration."
       },
       "interests": {
-        "title": "Automatisation et nouvelles technologies",
-        "description": "Curieux des outils qui simplifient les processus et des nouvelles approches techniques."
-      },
-      "opportunities": {
-        "title": "Ouvert aux opportunités",
-        "description": "À la recherche de nouvelles opportunités professionnelles pour contribuer à des projets concrets."
+        "title": "Qualité et évolution",
+        "description": "Je m’intéresse à l’automatisation, aux bonnes pratiques et aux technologies utiles."
       }
     }
   },
@@ -135,6 +118,9 @@
     },
     "featured": "Projet phare",
     "imageLabel": "Capture réelle",
+    "caseStudy": "Étude de cas",
+    "problem": "Le besoin",
+    "contribution": "Mon apport au projet",
     "viewProject": "Voir le projet",
     "viewSource": "Code source",
     "viewDemo": "Voir la démonstration",
@@ -145,6 +131,7 @@
     },
     "details": {
       "back": "Retour aux projets",
+      "contents": "Dans cette étude de cas",
       "year": "Année",
       "projectType": "Type",
       "institution": "Établissement",
@@ -222,6 +209,7 @@
     },
     "companyActivitiesTitle": "Activités sur les projets de l’entreprise",
     "projectActivitiesTitle": "Projet de soutenance · Coopérative",
+    "projectSummary": "Projet de fin d’études individuel : analyse des besoins, réalisation des applications web et mobile, puis déploiement dans un environnement de démonstration.",
     "technologiesTitle": "Technologies utilisées",
     "viewProject": "Découvrir le projet",
     "activities": {
@@ -265,7 +253,7 @@
     "eyebrow": "Contact",
     "title": "Construisons quelque chose ensemble.",
     "description": "Je suis disponible pour de nouvelles opportunités professionnelles en développement Full Stack ainsi que pour des collaborations sur des projets web et mobiles.",
-    "invitation": "Pour échanger au sujet d’une opportunité ou d’un projet, retrouvez-moi sur GitHub.",
+    "invitation": "Pour une opportunité professionnelle ou une collaboration, écrivez-moi directement à l’adresse courriel ci-dessous.",
     "channelsTitle": "Me contacter",
     "github": "GitHub",
     "email": "Courriel",

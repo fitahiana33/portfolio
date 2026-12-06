@@ -1,13 +1,6 @@
-export type AboutHighlightId =
-  | "education"
-  | "company"
-  | "specialization"
-  | "platforms"
-  | "interests"
-  | "opportunities";
+export type AboutHighlightId = "specialization" | "platforms" | "interests";
 
 export type AboutHighlight = {
   id: AboutHighlightId;
-  size: "standard" | "wide" | "tall";
   icon: AboutHighlightId;
 };
