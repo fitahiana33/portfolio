@@ -1,3 +1,4 @@
+import { skills } from "@/data/skills";
 import type { Profile } from "@/types/profile";
 
 export const profile = {
@@ -18,7 +19,9 @@ export const profile = {
     photo: "/images/profile/profil.jpeg",
     location: "https://www.openstreetmap.org/search?query=Antananarivo%2C%20Madagascar",
   },
-  technologies: ["React", "Vue.js", "FastAPI", "PostgreSQL", "Docker"],
+  technologies: skills
+    .filter((category) => category.id !== "architecture")
+    .flatMap((category) => category.skills.map((skill) => skill.name)),
 } satisfies Profile;
 
 export const profilePhotoFallback = "/images/profile/placeholder.svg";
